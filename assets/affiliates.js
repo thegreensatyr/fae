@@ -19,7 +19,7 @@
  */
 window.RR_AFFILIATES = {
   ids: {
-    travelpayouts_marker: "YOUR_TRAVELPAYOUTS_MARKER_ID",
+    travelpayouts_marker: "822681",
     cj_publisher_id:      "YOUR_CJ_PUBLISHER_ID",
     expedia_affiliate_id: "YOUR_EXPEDIA_AFFILIATE_ID",
     awin_publisher_id:    "YOUR_AWIN_PUBLISHER_ID",
@@ -35,6 +35,7 @@ window.RR_AFFILIATES = {
     amtrak:  { label: "Amtrak",                   program: "None verified - plain link, no commission",                         template: "" },
     cruise:  { label: "Cruise search",            program: "UNVERIFIED - pick a cruise program after joining a network",        template: "" },
     viator:  { label: "Viator tours",             program: "Viator partner program (via CJ or direct)",                          template: "" },
+    klook:   { label: "Klook tours + activities", program: "Klook via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=137&marker={id:travelpayouts_marker}&p=4110&trs=617651&u={url}" },
     ferry:   { label: "Ferry operator",           program: "None - direct link to the operator",                                 template: "" }
   }
 };
