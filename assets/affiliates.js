@@ -1,0 +1,40 @@
+/*
+ * RAINBOW ROUTE - AFFILIATE CONFIG (the only file you need to edit)
+ * ---------------------------------------------------------------
+ * Every affiliate link on the site is a normal public search link by default.
+ * When you join a program, paste your IDs below and (if the network gives you a
+ * deep-link format) a "template" for each provider. Nothing else needs to change.
+ *
+ * STATUS AT LAUNCH: no affiliate program joined yet. All IDs below are placeholders,
+ * so every link goes to the provider's public site and earns nothing.
+ *
+ * How a template works:
+ *   - Write the tracking link your network's dashboard gives you for a deep link.
+ *   - Put {url} where the destination URL goes (it will be URL-encoded for you),
+ *     or {url_raw} if the network wants it un-encoded.
+ *   - Put {id:some_id_name} where one of your IDs from "ids" below goes.
+ *   - Leave template as "" to keep the plain public link.
+ *   Example shape only (get the real format from your dashboard, do not guess):
+ *     template: "https://YOUR-NETWORK-DOMAIN/click?pid={id:cj_publisher_id}&url={url}"
+ */
+window.RR_AFFILIATES = {
+  ids: {
+    travelpayouts_marker: "YOUR_TRAVELPAYOUTS_MARKER_ID",
+    cj_publisher_id:      "YOUR_CJ_PUBLISHER_ID",
+    expedia_affiliate_id: "YOUR_EXPEDIA_AFFILIATE_ID",
+    awin_publisher_id:    "YOUR_AWIN_PUBLISHER_ID",
+    impact_partner_id:    "YOUR_IMPACT_PARTNER_ID",
+    viator_partner_id:    "YOUR_VIATOR_PARTNER_ID"
+  },
+  providers: {
+    flights: { label: "Flight search",            program: "Travelpayouts (flight brands) - or Expedia Group / Skyscanner later", template: "" },
+    booking: { label: "Booking.com",              program: "Booking.com via CJ",                                                template: "" },
+    expedia: { label: "Expedia",                  program: "Expedia Group Affiliate Program",                                    template: "" },
+    busbud:  { label: "Busbud (bus + train)",     program: "Busbud via CJ (or Travelpayouts)",                                   template: "" },
+    omio:    { label: "Omio (train + bus + flight)", program: "Omio affiliate programme",                                       template: "" },
+    amtrak:  { label: "Amtrak",                   program: "None verified - plain link, no commission",                         template: "" },
+    cruise:  { label: "Cruise search",            program: "UNVERIFIED - pick a cruise program after joining a network",        template: "" },
+    viator:  { label: "Viator tours",             program: "Viator partner program (via CJ or direct)",                          template: "" },
+    ferry:   { label: "Ferry operator",           program: "None - direct link to the operator",                                 template: "" }
+  }
+};
