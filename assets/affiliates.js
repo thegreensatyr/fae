@@ -48,6 +48,14 @@ window.RR_AFFILIATES = {
     gocity:  { label: "Go City passes", program: "Go City via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=62&marker={id:travelpayouts_marker}&p=1942&trs=617651&u={url}" },
     economybookings:{ label: "EconomyBookings", program: "EconomyBookings via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=10&marker={id:travelpayouts_marker}&p=2018&trs=617651&u={url}" },
     bikesbooking:{ label: "BikesBooking", program: "BikesBooking via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=57&marker={id:travelpayouts_marker}&p=1767&trs=617651&u={url}" },
+    qeeq: { label: "QEEQ", program: "QEEQ via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=172&marker={id:travelpayouts_marker}&p=4845&trs=617651&u={url}" },
+    wegotrip: { label: "WeGoTrip", program: "WeGoTrip via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=150&marker={id:travelpayouts_marker}&p=4487&trs=617651&u={url}" },
+    autoeurope: { label: "Auto Europe", program: "Auto Europe via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=143&marker={id:travelpayouts_marker}&p=4354&trs=617651&u={url}" },
+    aviasales: { label: "Aviasales", program: "Aviasales via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=100&marker={id:travelpayouts_marker}&p=4114&trs=617651&u={url}" },
+    intui: { label: "Intui.travel", program: "Intui.travel via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=22&marker={id:travelpayouts_marker}&p=657&trs=617651&u={url}" },
+    compensair: { label: "Compensair", program: "Compensair via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=86&marker={id:travelpayouts_marker}&p=4129&trs=617651&u={url}" },
+    saily: { label: "Saily", program: "Saily via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=629&marker={id:travelpayouts_marker}&p=8979&trs=617651&u={url}" },
+    kkday: { label: "KKday", program: "KKday via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=633&marker={id:travelpayouts_marker}&p=9074&trs=617651&u={url}" },
     ferry:   { label: "Ferry operator",           program: "None - direct link to the operator",                                 template: "" }
   }
 };
