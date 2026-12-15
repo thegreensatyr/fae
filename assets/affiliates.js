@@ -46,6 +46,7 @@ window.RR_AFFILIATES = {
     drimsim: { label: "Drimsim travel SIM", program: "Drimsim via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=102&marker={id:travelpayouts_marker}&p=2762&trs=617651&u={url}" },
     getrentacar:{ label: "GetRentacar", program: "GetRentacar via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=222&marker={id:travelpayouts_marker}&p=5996&trs=617651&u={url}" },
     gocity:  { label: "Go City passes", program: "Go City via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=62&marker={id:travelpayouts_marker}&p=1942&trs=617651&u={url}" },
+    economybookings:{ label: "EconomyBookings", program: "EconomyBookings via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=10&marker={id:travelpayouts_marker}&p=2018&trs=617651&u={url}" },
     ferry:   { label: "Ferry operator",           program: "None - direct link to the operator",                                 template: "" }
   }
 };
