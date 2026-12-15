@@ -162,3 +162,10 @@ table.cmp{min-width:640px}
 .fare-widget{min-height:320px}
 .slots > .flight-widget{grid-column:1 / -1;margin-top:0}
 .esim-widget{margin-top:.8rem}
+.slots > .claim-block{grid-column:1 / -1;min-width:0}
+.claim-block{min-width:0;max-width:100%}
+.widget-label{font-size:.95rem;margin:.9rem 0 0}
+.compensair-widget{margin-top:.4rem;min-height:160px}
+.slots > .ride-block{grid-column:1 / -1;min-width:0}
+.ride-block{min-width:0;max-width:100%}
+.kiwitaxi-widget{margin-top:.4rem;min-height:300px}

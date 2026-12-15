@@ -56,6 +56,8 @@ window.RR_AFFILIATES = {
     compensair: { label: "Compensair", program: "Compensair via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=86&marker={id:travelpayouts_marker}&p=4129&trs=617651&u={url}" },
     saily: { label: "Saily", program: "Saily via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=629&marker={id:travelpayouts_marker}&p=8979&trs=617651&u={url}" },
     kkday: { label: "KKday", program: "KKday via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=633&marker={id:travelpayouts_marker}&p=9074&trs=617651&u={url}" },
+    gigsky: { label: "GigSky travel eSIM", program: "GigSky via Travelpayouts short link (joined Dec 14, 2026), campaign 636", template: "https://gigsky.tp.st/6n6L2sRR" },
+    airhelp: { label: "AirHelp flight compensation", program: "AirHelp via Travelpayouts short link (joined Dec 14, 2026), campaign 120", template: "https://airhelp.tp.st/aCyuQYBt" },
     ferry:   { label: "Ferry operator",           program: "None - direct link to the operator",                                 template: "" }
   }
 };

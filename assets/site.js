@@ -26,7 +26,15 @@
         if(!v||String(v).indexOf('YOUR_')===0){ok=false;} else {tpl=tpl.replace(tok,encodeURIComponent(v));}
       });
       if(!ok) return;
-      a.href=tpl.replace('{url}',encodeURIComponent(a.href)).replace('{url_raw}',a.href);
+      var href=tpl.replace('{url}',encodeURIComponent(a.href)).replace('{url_raw}',a.href);
+      // SubID: <page>_<brand>, e.g. london_aviasales, compare_airhelp. Travelpayouts allows letters, digits, and underscore only.
+      if(/^https:\/\/(tp\.media\/|[a-z0-9-]+\.tp\.st\/)/.test(href)&&href.indexOf('sub_id=')<0){
+        var m=location.pathname.match(/^\/guides\/([a-z0-9-]+)/);
+        var page=m?m[1]:(location.pathname.replace(/^\/|\/$/g,'')||'home');
+        var sub=(page+'_'+a.getAttribute('data-aff')).toLowerCase().replace(/[^a-z0-9_]+/g,'_');
+        href+=(href.indexOf('?')<0?'?':'&')+'sub_id='+sub;
+      }
+      a.href=href;
     });
   }
   var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
