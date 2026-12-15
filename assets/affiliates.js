@@ -41,6 +41,7 @@ window.RR_AFFILIATES = {
     localrent:{ label: "Localrent car rental", program: "Localrent via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=87&marker={id:travelpayouts_marker}&p=2043&trs=617651&u={url}" },
     welcomepickups:{ label: "Welcome Pickups", program: "Welcome Pickups via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=627&marker={id:travelpayouts_marker}&p=8919&trs=617651&u={url}" },
     tiqets:  { label: "Tiqets attraction tickets", program: "Tiqets via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=89&marker={id:travelpayouts_marker}&p=2074&trs=617651&u={url}" },
+    airalo:  { label: "Airalo travel eSIM", program: "Airalo via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=541&marker={id:travelpayouts_marker}&p=8310&trs=617651&u={url}" },
     ferry:   { label: "Ferry operator",           program: "None - direct link to the operator",                                 template: "" }
   }
 };
