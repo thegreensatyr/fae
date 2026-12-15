@@ -161,3 +161,4 @@ table.cmp{min-width:640px}
 .flight-widget>*{max-width:100%;box-sizing:border-box}
 .fare-widget{min-height:320px}
 .slots > .flight-widget{grid-column:1 / -1;margin-top:0}
+.esim-widget{margin-top:.8rem}
