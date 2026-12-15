@@ -39,6 +39,7 @@ window.RR_AFFILIATES = {
     yesim:   { label: "Yesim travel eSIM",        program: "Yesim via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=224&marker={id:travelpayouts_marker}&p=5998&trs=617651&u={url}" },
     kiwitaxi:{ label: "Kiwitaxi airport transfers", program: "Kiwitaxi via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=1&marker={id:travelpayouts_marker}&p=647&trs=617651&u={url}" },
     localrent:{ label: "Localrent car rental", program: "Localrent via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=87&marker={id:travelpayouts_marker}&p=2043&trs=617651&u={url}" },
+    welcomepickups:{ label: "Welcome Pickups", program: "Welcome Pickups via Travelpayouts (joined Dec 14, 2026)", template: "https://tp.media/r?campaign_id=627&marker={id:travelpayouts_marker}&p=8919&trs=617651&u={url}" },
     ferry:   { label: "Ferry operator",           program: "None - direct link to the operator",                                 template: "" }
   }
 };
