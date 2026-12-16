@@ -169,3 +169,6 @@ table.cmp{min-width:640px}
 .slots > .ride-block{grid-column:1 / -1;min-width:0}
 .ride-block{min-width:0;max-width:100%}
 .kiwitaxi-widget{margin-top:.4rem;min-height:300px}
+
+.g-hero .answer{margin-top:1rem;color:var(--ink,#2b2233)}
+.g-hero .answer p{color:var(--ink,#2b2233);max-width:none;font-size:1.02rem}
