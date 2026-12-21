@@ -1,0 +1,37 @@
+# Rainbow Route
+
+> Independent, sourced LGBTQ-safe travel guides for 17 US and international destinations, with honest editorial safety ratings and plain-English comparisons of flights, buses, trains, and cruises.
+
+Site: https://rainbow-route.netlify.app/
+Destinations Index: https://rainbow-route.netlify.app/guides/
+Ways to Travel Comparison: https://rainbow-route.netlify.app/compare/
+About: https://rainbow-route.netlify.app/about/
+Affiliate Disclosure: https://rainbow-route.netlify.app/affiliate-disclosure/
+Privacy Policy: https://rainbow-route.netlify.app/privacy/
+
+## Editorial Safety Rating Method
+
+Every destination guide cites public legal sources (such as the Movement Advancement Project, ILGA-Europe's Rainbow Map, HRC's Municipal Equality Index, and U.S. State Department advisories) and assigns an editorial rating out of 5 across legal protection, community visibility, and practical context. Ratings are editorial opinion, not a guarantee of safety.
+
+## United States Guides (11)
+
+- [Anaheim, California](https://rainbow-route.netlify.app/guides/anaheim/) (4.5 / 5): Gay Days Anaheim, Disneyland Pride Nite 2027, nearby scenes & California protections.
+- [Austin, Texas](https://rainbow-route.netlify.app/guides/austin/) (3.5 / 5): West 4th Street nightlife, August Pride, Austin city vs Texas state laws.
+- [Chicago, Illinois](https://rainbow-route.netlify.app/guides/chicago/) (4.5 / 5): Northalsted (Boystown), June Pride Parade & Illinois statewide protections.
+- [Fort Lauderdale, Florida](https://rainbow-route.netlify.app/guides/fort-lauderdale/) (3.5 / 5): Wilton Manors, Wilton Drive, beach season & Florida legal context.
+- [New Orleans, Louisiana](https://rainbow-route.netlify.app/guides/new-orleans/) (3.5 / 5): French Quarter, Southern Decadence & city vs Louisiana state laws.
+- [Orlando, Florida](https://rainbow-route.netlify.app/guides/orlando/) (3.5 / 5): GayDays 2027 (June 3-7), theme parks, Pulse memorial & Florida legal context.
+- [Palm Springs, California](https://rainbow-route.netlify.app/guides/palm-springs/) (5.0 / 5): Warm Sands resorts, Arenas District, HRC 100 & PSP or LAX access.
+- [Portland, Oregon](https://rainbow-route.netlify.app/guides/portland/) (4.5 / 5): Oregon statewide protections, July Portland Pride & PDX MAX light rail.
+- [Provincetown, Massachusetts](https://rainbow-route.netlify.app/guides/provincetown/) (5.0 / 5): Commercial Street, Family Week, August Carnival & seasonal ferries.
+- [San Francisco, California](https://rainbow-route.netlify.app/guides/san-francisco/) (5.0 / 5): The Castro, SoMa, Transgender District & SF Pride 2027 dates.
+- [Seattle, Washington](https://rainbow-route.netlify.app/guides/seattle/) (4.5 / 5): Capitol Hill, June Pride parade, Washington protections & SEA light rail.
+
+## International Guides (6)
+
+- [Berlin, Germany](https://rainbow-route.netlify.app/guides/berlin/) (4.5 / 5): Schöneberg, Schwules Museum, Christopher Street Day & Germany legal facts.
+- [Lisbon, Portugal](https://rainbow-route.netlify.app/guides/lisbon/) (4.5 / 5): Is Lisbon safe for LGBTQ travelers? Príncipe Real, Bairro Alto & Portugal 2026 Rainbow Map.
+- [London, England](https://rainbow-route.netlify.app/guides/london/) (4.0 / 5): Soho's Old Compton Street, Vauxhall, Pride in London & UK legal context.
+- [Mexico City, Mexico](https://rainbow-route.netlify.app/guides/mexico-city/) (4.0 / 5): Zona Rosa, June Pride march, legal milestones & practical safety tips.
+- [Montreal, Quebec, Canada](https://rainbow-route.netlify.app/guides/montreal/) (4.5 / 5): The Village pedestrian mall, Fierté Montréal & Quebec Charter protections.
+- [Puerto Vallarta, Mexico](https://rainbow-route.netlify.app/guides/puerto-vallarta/) (4.0 / 5): Zona Romántica, Playa de los Muertos, Jalisco advisory & PVR transfers.
